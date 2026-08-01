@@ -1,0 +1,82 @@
+[
+    {
+        "title": "What Is a Woman?",
+        "url": "https://en.wikipedia.org/wiki/What_Is_a_Woman?",
+        "domain": "en.wikipedia.org",
+        "category": "Encyclopedia",
+        "reliability": 4,
+        "snippet": "What Is a Woman? is a 2022 American documentary film about gender and transgender issues, directed by Justin Folk and presented by conservative political commentator Matt Walsh. It was released by conservative website The Daily Wire. In it, Walsh asks various people \"What is a woman?\" with the goal of showing them that their definition of womanhood is circular. Walsh said he made it in opposition to gender ideology. It is described in many sources as anti-trans or transphobic. It was released to subscribers of The Daily Wire on June 1, 2022, coinciding with the start of Pride Month.What Is a Woman? received mixed reviews. Walsh's approach garnered praise from conservative commentators, while drawing criticism from other sources, including advocates of transgender healthcare. According to transgender activists and others who appeared in it, Walsh had invited individuals to participate under false pretenses. Walsh's tour to showcase What Is a Woman? at college campuses sparked protests. In June 2023, during the subsequent Pride Month, it gained further attention when Elon Musk promoted it on Twitter. The title, \"What is a woman?\", has become a widespread rhetorical question in anti-trans discourse."
+    },
+    {
+        "title": "Retrieval-augmented generation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "domain": "en.wikipedia.org",
+        "category": "Encyclopedia",
+        "reliability": 4,
+        "snippet": "Retrieval-augmented generation ( RAG ) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources."
+    },
+    {
+        "title": "What is Retrieval-Augmented Generation ( RAG )? - YouTube",
+        "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+        "domain": "www.youtube.com",
+        "category": "General Web",
+        "reliability": 3,
+        "snippet": "What is Retrieval-Augmented Generation ( RAG )? Tap to unmute. 2x."
+    },
+    {
+        "title": "What is RAG ? And why should you care? | by Aqsazafar | Medium",
+        "url": "https://aqsazafar81.medium.com/what-is-rag-and-why-should-you-care-d74f682fe382",
+        "domain": "aqsazafar81.medium.com",
+        "category": "Blog",
+        "reliability": 3,
+        "snippet": "That is it. You now understand RAG better than most people who work in tech. Next time someone says “this chatbot uses RAG ,” you will know exactly what they mean and why it matters."
+    },
+    {
+        "title": "What Is RAG ? Retrieval-Augmented Generation Explained",
+        "url": "https://alicelabs.ai/en/insights/what-is-rag",
+        "domain": "alicelabs.ai",
+        "category": "General Web",
+        "reliability": 3,
+        "snippet": "What is RAG in simple terms? RAG (Retrieval-Augmented Generation) is a way to give an AI model access to external documents before it generates an answer."
+    },
+    {
+        "title": "What is RAG ? Why It Matters & Where It Falls Short",
+        "url": "https://memgraph.com/blog/what-is-rag",
+        "domain": "memgraph.com",
+        "category": "General Web",
+        "reliability": 3,
+        "snippet": "RAG is one of the most effective ways to connect large language models with real-world data. It bridges what models know with what they can learn on demand..."
+    },
+    {
+        "title": "What Is RAG (Retrieval-Augmented Generation)? How Large...",
+        "url": "https://gate.ai/blog/what-is-rag-retrieval-augmented-generation-how-large-language-models-use-external-knowledge-to-generate-answers",
+        "domain": "gate.ai",
+        "category": "General Web",
+        "reliability": 3,
+        "snippet": "What Is RAG and What Problem Does It Solve? RAG strengthens the response capabilities of large language models through a \"retrieve-then-generate\" approach."
+    },
+    {
+        "title": "What is RAG (retrieval-augmented generation)? Explained simply",
+        "url": "https://tryiro.com/blog/what-is-rag",
+        "domain": "tryiro.com",
+        "category": "General Web",
+        "reliability": 3,
+        "snippet": "What is the difference between RAG and a normal AI model?No — knowing what RAG is helps you trust grounded tools, but you do not need to build it."
+    },
+    {
+        "title": "What is RAG and Why Should SaaS Founders Care? | Singularity Digital",
+        "url": "https://singularity.digital/insights/what-is-rag-and-why-should-saas-founders-care/",
+        "domain": "singularity.digital",
+        "category": "General Web",
+        "reliability": 3,
+        "snippet": "What is RAG ? How Does RAG Work? RAG is how AI models find and use specific, up-to-date information to answer user questions, instead of relying on their training data."
+    },
+    {
+        "title": "RAG Explained Simply: How AI Answers From Your Own... | zalt.me",
+        "url": "https://zalt.me/blog/2026/06/what-is-rag",
+        "domain": "zalt.me",
+        "category": "General Web",
+        "reliability": 3,
+        "snippet": "What Is RAG and How Does It Work? Retrieval-augmented generation ( RAG ) gives a language model an open-book exam instead of a closed one: before the model writes its answer..."
+    }
+]

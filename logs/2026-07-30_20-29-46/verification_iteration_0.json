@@ -1,0 +1,17 @@
+{
+    "confidence": "Medium",
+    "requires_research": true,
+    "supported_claims": [
+        "Alexander the Great died on June 13, 323 BC, in Babylon, at the age of 32",
+        "The exact cause of his death remains uncertain",
+        "Various theories proposed, including natural causes such as malaria, typhoid fever, and poisoning"
+    ],
+    "unsupported_claims": [
+        "Alexander's death was due to a specific medical condition such as acute pancreatitis, Guillain-Barré syndrome, or West Nile virus",
+        "Alexander was poisoned by a specific person or substance"
+    ],
+    "missing_topics": [
+        "A definitive cause of Alexander's death",
+        "A detailed analysis of the medical conditions proposed as possible causes of his death"
+    ]
+}

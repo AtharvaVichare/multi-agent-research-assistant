@@ -1,0 +1,20 @@
+{
+    "confidence": "Medium",
+    "requires_research": true,
+    "supported_claims": [
+        "Alexander the Great died in Babylon (palace of Nebuchadnezzar II).",
+        "Contemporary accounts describe rapid onset of fever, severe back pain, and a ten‑day illness.",
+        "Modern scholarship lists malaria and typhoid fever as the most frequently cited natural causes.",
+        "Pyogenic spondylitis or meningitis have been suggested as complications of infection (2004 analysis).",
+        "Alcohol‑induced deterioration is mentioned in ancient accounts of a prolonged banquet and drinking bout.",
+        "Poisoning is noted as a speculative possibility in historical discussions.",
+        "Internal organ damage such as bowel perforation is cited in the NEJM 1998 analysis.",
+        "The overall lack of conclusive proof and ongoing scholarly debate are reflected in multiple sources."
+    ],
+    "unsupported_claims": [
+        "The report states Alexander died at age 32, whereas authoritative sources list his age at death as 33.",
+        "The report cites a West Nile virus theory from \"Passport Health,\" but no such source appears in the supplied search results.",
+        "The report gives the death date as 13 June 323 BC, while the Babylonian astronomical diary (Wikipedia) records the death between the evening of 10 June and the evening of 11 June 323 BC, creating a discrepancy."
+    ],
+    "missing_topics": []
+}

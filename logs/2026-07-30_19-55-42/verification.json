@@ -1,0 +1,16 @@
+{
+    "confidence": "High",
+    "requires_research": false,
+    "supported_claims": [
+        "The Bible is the best-selling book of all time, with an estimated 5 to 7 billion copies sold and distributed as of 2021.",
+        "Other popular books include the Qur'an, the Book of Mormon, and the Bhagavad Gita, with estimated sales ranging from 800 million to over 6.5 billion copies.",
+        "The Harry Potter series has sold over 500 million copies."
+    ],
+    "unsupported_claims": [
+        "No unsupported claims found in the report."
+    ],
+    "missing_topics": [
+        "Sales figures for books like 'Don Quixote', 'The Lord of the Rings', and other popular novels are mentioned in some sources, but not consistently across all sources.",
+        "More information on the sales of non-religious texts and their rankings could be explored."
+    ]
+}

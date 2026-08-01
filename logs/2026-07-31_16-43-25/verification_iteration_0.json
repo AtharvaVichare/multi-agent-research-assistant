@@ -1,0 +1,17 @@
+{
+    "confidence": "Medium",
+    "requires_research": true,
+    "supported_claims": [
+        "The Royal Navy perfected naval blockades, inflicting severe economic and psychological damage on France (supported by Source 1).",
+        "The Royal Navy reached a peak of efficiency, dominating all of Britain’s adversary navies (supported by Source 2).",
+        "All authoritative sources reviewed indicate that the British Royal Navy was superior to the French navy during the Napoleonic Wars.",
+        "The Royal Navy was the dominant force at sea, maintaining blockades, supporting campaigns, and defending British interests worldwide (supported by Source 4).",
+        "The Royal Navy prevailed over a larger French flagship at the Battle of the Nile under Admiral Nelson (supported by Community Source 2)."
+    ],
+    "unsupported_claims": [
+        "The British navy dealt a crushing defeat to a Franco‑Spanish fleet at Trafalgar, preventing France’s invasion plans (attributed to Source 3, which does not contain this claim).",
+        "The French navy was crippled by a purge, reducing its effectiveness and preventing it from holding off the Royal Navy (attributed to Community Source 1, which does not provide evidence of this effect)."
+    ],
+    "missing_topics": [],
+    "source_conflicts": []
+}

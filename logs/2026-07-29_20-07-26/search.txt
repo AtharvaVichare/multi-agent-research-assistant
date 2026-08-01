@@ -1,0 +1,237 @@
+# Search Results
+
+## Authoritative Sources
+
+
+Source 1
+
+Title:
+What Is a Woman?
+
+Website:
+en.wikipedia.org
+
+Category:
+Encyclopedia
+
+Reliability:
+4/5
+
+URL:
+https://en.wikipedia.org/wiki/What_Is_a_Woman?
+
+Snippet:
+What Is a Woman? is a 2022 American documentary film about gender and transgender issues, directed by Justin Folk and presented by conservative political commentator Matt Walsh. It was released by conservative website The Daily Wire. In it, Walsh asks various people "What is a woman?" with the goal of showing them that their definition of womanhood is circular. Walsh said he made it in opposition to gender ideology. It is described in many sources as anti-trans or transphobic. It was released to subscribers of The Daily Wire on June 1, 2022, coinciding with the start of Pride Month.What Is a Woman? received mixed reviews. Walsh's approach garnered praise from conservative commentators, while drawing criticism from other sources, including advocates of transgender healthcare. According to transgender activists and others who appeared in it, Walsh had invited individuals to participate under false pretenses. Walsh's tour to showcase What Is a Woman? at college campuses sparked protests. In June 2023, during the subsequent Pride Month, it gained further attention when Elon Musk promoted it on Twitter. The title, "What is a woman?", has become a widespread rhetorical question in anti-trans discourse.
+
+------------------------------------------------------------
+
+
+## Community Sources
+
+
+Source 1
+
+Title:
+What is RAG? - Retrieval-Augmented Generation AI Explained - AWS
+
+Website:
+
+
+Category:
+General Web
+
+Reliability:
+3/5
+
+URL:
+
+
+Snippet:
+
+
+------------------------------------------------------------
+
+
+Source 2
+
+Title:
+Google Translate
+
+Website:
+translate.google.com
+
+Category:
+General Web
+
+Reliability:
+3/5
+
+URL:
+https://translate.google.com/m
+
+Snippet:
+Google home Send feedback Privacy and terms Switch to full site
+
+------------------------------------------------------------
+
+
+Source 3
+
+Title:
+Google Terjemahan - Google Translate
+
+Website:
+translate.google.com
+
+Category:
+General Web
+
+Reliability:
+3/5
+
+URL:
+https://translate.google.com/?hl=id-id
+
+Snippet:
+Layanan Google yang ditawarkan tanpa biaya ini dapat langsung menerjemahkan berbagai kata, frasa, dan halaman web ke bahasa Indonesia dan lebih dari 100 bahasa lainnya.
+
+------------------------------------------------------------
+
+
+Source 4
+
+Title:
+ترجمة Google - Google Translate
+
+Website:
+translate.google.com
+
+Category:
+General Web
+
+Reliability:
+3/5
+
+URL:
+https://translate.google.com/details?hl=ar&sl=en&tl=ar&op=translate
+
+Snippet:
+لا يدعم هذا المتصفّح الإدخال الصوتي. إرسال ملاحظات
+
+------------------------------------------------------------
+
+
+Source 5
+
+Title:
+Prekladač Google – osobný tlmočník v telefóne alebo počítači
+
+Website:
+translate.google.com
+
+Category:
+General Web
+
+Reliability:
+3/5
+
+URL:
+https://translate.google.com/intl/sk/about/
+
+Snippet:
+Naučte sa prekladať text, reč, obrázky, dokumenty, weby a ďalší obsah pomocou Prekladača Google.
+
+------------------------------------------------------------
+
+
+Source 6
+
+Title:
+ترجمه Google - مترجم شفاهی شخصی در تلفن یا رایانه شما
+
+Website:
+translate.google.com
+
+Category:
+General Web
+
+Reliability:
+3/5
+
+URL:
+https://translate.google.com/intl/fa/about/
+
+Snippet:
+با نحوه ترجمه کردن نوشتار، گفتار، تصاویر، اسناد، وبسایتها، و غیره با «ترجمه Google» آشنا شوید.
+
+------------------------------------------------------------
+
+
+Source 7
+
+Title:
+Google Traductor: Un intérprete personal en tu teléfono o computadora
+
+Website:
+translate.google.com
+
+Category:
+General Web
+
+Reliability:
+3/5
+
+URL:
+https://translate.google.com/intl/es-419/about/
+
+Snippet:
+Descubre cómo traducir texto, conversaciones, imágenes, documentos, sitios web y mucho más con Google Traductor.
+
+------------------------------------------------------------
+
+
+Source 8
+
+Title:
+Google Перекладач – ваш персональний перекладач на телефоні …
+
+Website:
+translate.google.com
+
+Category:
+General Web
+
+Reliability:
+3/5
+
+URL:
+https://translate.google.com/intl/uk/about/
+
+Snippet:
+Дізнайтеся, як перекладати сторінки та зображення з текстом, мовлення, документи, веб-сайти й багато іншого за допомогою Google Перекладача
+
+------------------------------------------------------------
+
+
+Source 9
+
+Title:
+Google tulkotājs — personīgais tulks jūsu tālrunī vai datorā
+
+Website:
+translate.google.com
+
+Category:
+General Web
+
+Reliability:
+3/5
+
+URL:
+https://translate.google.com/intl/lv/about/
+
+Snippet:
+Uzziniet, kā tulkot tekstu, runu, attēlu saturu, dokumentus, vietnes, kā arī citu saturu, izmantojot Google tulkotāju.
+
+------------------------------------------------------------
+

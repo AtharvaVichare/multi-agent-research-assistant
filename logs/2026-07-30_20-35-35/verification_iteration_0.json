@@ -1,0 +1,17 @@
+{
+    "confidence": "Medium",
+    "requires_research": true,
+    "supported_claims": [
+        "Alexander's death occurred in Babylon",
+        "Possible causes of death include neurological causes, fulminant hepatic failure, West Nile virus, and Guillain-Barré syndrome",
+        "Theories suggest that Alexander may have been poisoned, with possible culprits including white hellebore (Veratrum album) or other substances"
+    ],
+    "unsupported_claims": [
+        "Alexander's body did not show signs of decay for several days after his death due to his possible divinity",
+        "Alexander was still alive when he was declared dead and may have been murdered during embalming"
+    ],
+    "missing_topics": [
+        "Definitive diagnosis of Alexander's cause of death",
+        "Consensus among historians and scholars on the cause of Alexander's death"
+    ]
+}
