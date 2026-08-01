@@ -1,9 +1,0 @@
-{
-    "confidence": "Low",
-    "requires_research": true,
-    "supported_claims": [],
-    "unsupported_claims": [
-        "Critic Agent failed to parse JSON."
-    ],
-    "missing_topics": []
-}
