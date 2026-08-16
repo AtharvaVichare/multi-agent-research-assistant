@@ -1,6 +1,10 @@
 from typing import TypedDict, List, Dict, Optional
 from langgraph.graph import StateGraph, END
 
+from utils.env import ensure_env
+
+ensure_env()
+
 from agents.planner_agent import planner_agent, refine_planner
 from agents.SearchAgent import search_agent
 from agents.processor_agent import processor_agent

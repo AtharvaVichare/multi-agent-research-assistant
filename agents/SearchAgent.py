@@ -1,8 +1,12 @@
-from tavily import TavilyClient
 import os
 import time
 
+from tavily import TavilyClient
+
+from utils.env import ensure_env
 from utils.source_classifier import classify_source, get_domain
+
+ensure_env()
 
 client = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
 
