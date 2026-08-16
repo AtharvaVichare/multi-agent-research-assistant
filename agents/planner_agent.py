@@ -1,7 +1,12 @@
-from groq import Groq
 import json
 import os
 import time
+
+from groq import Groq
+
+from utils.env import ensure_env
+
+ensure_env()
 
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 

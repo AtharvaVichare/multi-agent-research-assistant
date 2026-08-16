@@ -1,10 +1,11 @@
+from utils.env import ensure_env
+
+ensure_env()
+
 import json
-from dotenv import load_dotenv
 
 from graph import run_research
 from utils.logger import Logger
-
-load_dotenv()
 
 
 def main():
