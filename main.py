@@ -1,10 +1,12 @@
 import json
 from dotenv import load_dotenv
 
+load_dotenv()
+
 from graph import run_research
 from utils.logger import Logger
 
-load_dotenv()
+
 
 
 def main():
